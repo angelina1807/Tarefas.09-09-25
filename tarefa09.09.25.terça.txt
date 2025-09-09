@@ -1,0 +1,41 @@
+Exercícios de API em .NETAPI de Olá Mundo
+Crie um endpoint GET /ola que retorne a mensagem:
+o    { "mensagem": "Olá, mundo!" }Data e Hora
+Crie um endpoint GET /datahora que retorne a data e hora atuais do servidor.
+
+Tabuada
+Crie um endpoint GET /tabuada/{numero} que retorne a tabuada do número passado na rota.
+Gerenciamento de Usuários (em memória)
+Crie uma API com os seguintes endpoints:
+GET /usuarios → lista todos os usuários.
+GET /usuarios/{id} → retorna um usuário pelo ID.
+POST /usuarios → cadastra um novo usuário.
+DELETE /usuarios/{id} → remove um usuário.
+Os usuários podem ser guardados em uma lista na memória.Conversor de Temperatura
+
+Crie um endpoint GET /converter/celsius/{valor} que retorne o valor convertido em Fahrenheit e Kelvin.
+
+Calculadora via Query String
+Crie um endpoint GET /calc que receba dois números a e b por query string e retorne:
+Soma, Subtração, Multiplicação e Divisão.
+Exemplo: /calc?a=10&b=5
+
+API de Tarefas (ToDo List)
+Crie um CRUD completo:
+POST /tarefas → cria uma nova tarefa (Id, Titulo, Concluida).
+GET /tarefas → lista todas.
+GET /tarefas/{id} → busca uma tarefa pelo ID.
+PUT /tarefas/{id} → atualiza uma tarefa.
+DELETE /tarefas/{id} → exclui uma tarefa.
+
+API de Produtos com Filtro
+Crie uma API de produtos (Id, Nome, Preco).
+Endpoints:
+GET /produtos → lista todos.
+GET /produtos?minPreco=50&maxPreco=200 → filtra por faixa de preço.
+POST /produtos → adiciona um produto.
+(Pode usar lista em memória ou um banco de dados simples).Autenticação Simples (Login Fake)
+
+Crie um endpoint POST /login que receba usuario e senha.
+Se for admin e 123, retorne { "token": "abc123" }.
+Caso contrário, retorne erro 401 Unauthorized.
